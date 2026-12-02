@@ -6,7 +6,7 @@
 	"dependencies": {
 		"@heroicons/react": "^2.2.0",
 		"@tanstack/react-query": "^5.108.4",
-		"better-auth": "^1.7.27",
+		"better-auth": "^1.7.28",
 		"better-sqlite3": "^13.2.0",
 		"date-fns": "^4.4.0",
 		"i18n-iso-countries": "^7.14.0",
@@ -20,12 +20,12 @@
 		"server-only": "^0.0.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@tanstack/react-query-devtools": "^5.108.4",
 		"@types/better-sqlite3": "^9.6.0",
-		"@types/node": "^26.6.6",
-		"@types/react": "^19.3.0",
+		"@types/node": "^26.6.7",
+		"@types/react": "^19.3.1",
 		"@types/react-dom": "^19.3.0",
 		"daisyui": "^5.8.2",
 		"only-allow": "^1.2.2",
