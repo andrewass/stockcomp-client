@@ -25,7 +25,7 @@
 		"@tanstack/react-query-devtools": "^5.108.7",
 		"@types/better-sqlite3": "^9.6.0",
 		"@types/node": "^26.6.12",
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
 		"daisyui": "^5.8.3",
 		"only-allow": "^1.2.2",
