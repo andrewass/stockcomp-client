@@ -5,7 +5,7 @@
 	"type": "module",
 	"dependencies": {
 		"@heroicons/react": "^2.2.0",
-		"@tanstack/react-query": "^5.108.7",
+		"@tanstack/react-query": "^5.108.8",
 		"better-auth": "^1.7.30",
 		"better-sqlite3": "^13.2.0",
 		"date-fns": "^4.4.0",
@@ -22,7 +22,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
 		"@tailwindcss/postcss": "^4.3.5",
-		"@tanstack/react-query-devtools": "^5.108.7",
+		"@tanstack/react-query-devtools": "^5.108.8",
 		"@types/better-sqlite3": "^9.6.0",
 		"@types/node": "^26.6.12",
 		"@types/react": "^19.3.4",
@@ -30,7 +30,7 @@
 		"daisyui": "^5.8.3",
 		"only-allow": "^1.2.2",
 		"tailwindcss": "^4.3.5",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	},
 	"scripts": {
 		"preinstall": "npx only-allow pnpm",
