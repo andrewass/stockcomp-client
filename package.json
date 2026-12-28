@@ -5,8 +5,8 @@
 	"type": "module",
 	"dependencies": {
 		"@heroicons/react": "^2.2.0",
-		"@tanstack/react-query": "^5.108.8",
-		"better-auth": "^1.7.30",
+		"@tanstack/react-query": "^5.108.9",
+		"better-auth": "^1.7.31",
 		"better-sqlite3": "^13.2.0",
 		"date-fns": "^4.4.0",
 		"i18n-iso-countries": "^7.14.0",
@@ -14,7 +14,7 @@
 		"react": "^19.3.1",
 		"react-country-flag": "^3.1.0",
 		"react-dom": "^19.3.1",
-		"react-hook-form": "^7.93.0",
+		"react-hook-form": "^7.94.0",
 		"react-hot-toast": "^2.6.1",
 		"recharts": "^3.11.3",
 		"server-only": "^0.0.1"
@@ -22,7 +22,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
 		"@tailwindcss/postcss": "^4.3.5",
-		"@tanstack/react-query-devtools": "^5.108.8",
+		"@tanstack/react-query-devtools": "^5.108.9",
 		"@types/better-sqlite3": "^9.6.0",
 		"@types/node": "^26.6.12",
 		"@types/react": "^19.3.4",
